@@ -1,0 +1,220 @@
+{
+  "download_directory": "./downloads",
+  "confirm_before_download": true,
+  "confirm_before_update": true,
+  "max_release_pages": 5,
+  "software": [
+    {
+      "name": "neovim",
+      "provider": "github",
+      "repository_url": "https://github.com/neovim/neovim",
+      "current_version": "v0.12.6",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "tar.gz$"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "ast-grep",
+      "provider": "github",
+      "repository_url": "https://github.com/ast-grep/ast-grep",
+      "current_version": "0.51.3",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "gnu"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "difftastic",
+      "provider": "github",
+      "repository_url": "https://github.com/wilfred/difftastic",
+      "current_version": "0.72.0",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "helix",
+      "provider": "github",
+      "repository_url": "https://github.com/helix-editor/helix",
+      "current_version": "25.07.1",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "jujutsu",
+      "provider": "github",
+      "repository_url": "https://github.com/jj-vcs/jj",
+      "current_version": "v0.47.1",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "neovide",
+      "provider": "github",
+      "repository_url": "https://github.com/neovide/neovide",
+      "current_version": "0.17.2",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "opencode-desktop",
+      "provider": "github",
+      "repository_url": "https://github.com/anomalyco/opencode",
+      "current_version": "v2.3.2",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "exclude_version_patterns": [
+          "^v1\\.",
+          "^process-daemon"
+        ],
+        "asset_include_patterns": [
+          "amd64",
+          "linux",
+          "desktop",
+          "deb"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "opencode-cli",
+      "provider": "github",
+      "repository_url": "https://github.com/anomalyco/opencode",
+      "current_version": "v2.3.2",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "exclude_version_patterns": [
+          "^v1\\.",
+          "^process-daemon"
+        ],
+        "asset_include_patterns": [
+          "linux-x64"
+        ],
+        "asset_exclude_patterns": [
+          "baseline",
+          "musl"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "yazi",
+      "provider": "github",
+      "repository_url": "https://github.com/sxyazi/yazi",
+      "current_version": "v26.9.1",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl",
+          "zip"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "zellij",
+      "provider": "github",
+      "repository_url": "https://github.com/zellij-org/zellij",
+      "current_version": "v0.46.0",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl",
+          "tar"
+        ],
+        "asset_exclude_patterns": [
+          "no-web"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "CherryStudio",
+      "provider": "github",
+      "repository_url": "https://github.com/cherryhq/cherry-studio",
+      "current_version": "v2.2.2",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x64",
+          "linux",
+          "deb"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    }
+  ]
+}

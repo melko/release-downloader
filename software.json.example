@@ -1,0 +1,85 @@
+{
+  "download_directory": "./downloads",
+  "confirm_before_download": true,
+  "confirm_before_update": true,
+  "max_release_pages": 5,
+  "software": [
+    {
+      "name": "PowerShell",
+      "provider": "github",
+      "repository_url": "https://github.com/PowerShell/PowerShell",
+      "current_version": "7.4.6",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "exclude_version_patterns": [
+          "(?:^|[._+\\-\\s])alpha(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])beta(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])rc\\d*(?:$|[._+\\-\\s])",
+          "(?:^|[._+\\-\\s])preview(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])nightly(?:$|[._+\\-\\s\\d])"
+        ],
+        "asset_include_patterns": [
+          "win-x64.*\\.msi$"
+        ],
+        "asset_exclude_patterns": [
+          "arm64",
+          "symbols",
+          "sha256"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "GitLab Runner",
+      "provider": "gitlab",
+      "repository_url": "https://gitlab.com/gitlab-org/gitlab-runner",
+      "current_version": "17.5.0",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "exclude_version_patterns": [
+          "(?:^|[._+\\-\\s])alpha(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])beta(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])rc\\d*(?:$|[._+\\-\\s])",
+          "(?:^|[._+\\-\\s])preview(?:$|[._+\\-\\s\\d])",
+          "(?:^|[._+\\-\\s])nightly(?:$|[._+\\-\\s\\d])"
+        ],
+        "asset_include_patterns": [
+          "windows",
+          "amd64",
+          "\\.exe$"
+        ],
+        "asset_exclude_patterns": [
+          "sha256",
+          "fips"
+        ],
+        "asset_kinds": [
+          "asset",
+          "other",
+          "package"
+        ]
+      }
+    },
+    {
+      "name": "Applicazione interna",
+      "provider": "gitlab",
+      "repository_url": "https://gitlab.example.com/platform/applicazione",
+      "current_version": "2.4.1",
+      "filters": {
+        "include_prereleases": false,
+        "asset_include_patterns": [
+          "linux",
+          "amd64",
+          "\\.tar\\.gz$"
+        ],
+        "asset_exclude_patterns": [
+          "sha256",
+          "debug"
+        ]
+      }
+    }
+  ]
+}
