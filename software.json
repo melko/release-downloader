@@ -215,6 +215,24 @@
           "asset"
         ]
       }
+    },
+    {
+      "name": "typst",
+      "provider": "github",
+      "repository_url": "https://github.com/typst/typst",
+      "current_version": "v0.15.1",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
     }
   ]
 }
