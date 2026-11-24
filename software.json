@@ -97,7 +97,7 @@
       "name": "neovide",
       "provider": "github",
       "repository_url": "https://github.com/neovide/neovide",
-      "current_version": "0.17.2",
+      "current_version": "0.17.3",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -114,7 +114,7 @@
       "name": "opencode-desktop",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.3.2",
+      "current_version": "v2.4.1",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -137,7 +137,7 @@
       "name": "opencode-cli",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.3.2",
+      "current_version": "v2.4.1",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -180,14 +180,14 @@
       "name": "zellij",
       "provider": "github",
       "repository_url": "https://github.com/zellij-org/zellij",
-      "current_version": "v0.46.0",
+      "current_version": "v0.46.1",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
         "asset_include_patterns": [
           "x86_64",
           "linux",
-          "musl",
+          "gnu",
           "tar"
         ],
         "asset_exclude_patterns": [
@@ -202,7 +202,7 @@
       "name": "CherryStudio",
       "provider": "github",
       "repository_url": "https://github.com/cherryhq/cherry-studio",
-      "current_version": "v2.2.2",
+      "current_version": "v2.2.3",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
