@@ -2,7 +2,7 @@
   "download_directory": "./downloads",
   "confirm_before_download": true,
   "confirm_before_update": true,
-  "max_release_pages": 5,
+  "max_release_pages": 1,
   "software": [
     {
       "name": "neovim",
