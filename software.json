@@ -233,6 +233,24 @@
           "asset"
         ]
       }
+    },
+    {
+      "name": "nu-shell",
+      "provider": "github",
+      "repository_url": "https://github.com/nushell/nushell",
+      "current_version": "0.117.0",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "musl"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
     }
   ]
 }
