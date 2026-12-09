@@ -79,7 +79,7 @@
       "name": "jujutsu",
       "provider": "github",
       "repository_url": "https://github.com/jj-vcs/jj",
-      "current_version": "v0.47.1",
+      "current_version": "v0.48.0",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -97,7 +97,7 @@
       "name": "neovide",
       "provider": "github",
       "repository_url": "https://github.com/neovide/neovide",
-      "current_version": "0.17.6",
+      "current_version": "0.17.7",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -114,7 +114,7 @@
       "name": "opencode-desktop",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.4.3",
+      "current_version": "v2.5.0",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -137,7 +137,7 @@
       "name": "opencode-cli",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.4.3",
+      "current_version": "v2.5.0",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -202,7 +202,7 @@
       "name": "CherryStudio",
       "provider": "github",
       "repository_url": "https://github.com/cherryhq/cherry-studio",
-      "current_version": "v2.2.6",
+      "current_version": "v2.2.7",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
