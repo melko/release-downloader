@@ -251,6 +251,44 @@
           "asset"
         ]
       }
+    },
+    {
+      "name": "logseq",
+      "provider": "github",
+      "repository_url": "https://github.com/logseq/logseq",
+      "current_version": "2.0.4",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "x86_64",
+          "linux",
+          "AppImage"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
+    },
+    {
+      "name": "tine",
+      "provider": "github",
+      "repository_url": "https://github.com/martinkoutecky/tine",
+      "current_version": "v0.9.3",
+      "filters": {
+        "include_prereleases": false,
+        "include_drafts": false,
+        "asset_include_patterns": [
+          "amd64",
+          "deb"
+        ],
+        "asset_exclude_patterns": [
+          "sig"
+        ],
+        "asset_kinds": [
+          "asset"
+        ]
+      }
     }
   ]
 }
