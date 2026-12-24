@@ -26,7 +26,7 @@
       "name": "ast-grep",
       "provider": "github",
       "repository_url": "https://github.com/ast-grep/ast-grep",
-      "current_version": "0.51.3",
+      "current_version": "0.51.4",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -114,7 +114,7 @@
       "name": "opencode-desktop",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.5.1",
+      "current_version": "v2.6.7",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -137,7 +137,7 @@
       "name": "opencode-cli",
       "provider": "github",
       "repository_url": "https://github.com/anomalyco/opencode",
-      "current_version": "v2.5.1",
+      "current_version": "v2.6.7",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -180,7 +180,7 @@
       "name": "zellij",
       "provider": "github",
       "repository_url": "https://github.com/zellij-org/zellij",
-      "current_version": "v0.46.1",
+      "current_version": "v0.46.2",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -202,7 +202,7 @@
       "name": "CherryStudio",
       "provider": "github",
       "repository_url": "https://github.com/cherryhq/cherry-studio",
-      "current_version": "v2.2.8",
+      "current_version": "v2.2.11",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
@@ -238,7 +238,7 @@
       "name": "nu-shell",
       "provider": "github",
       "repository_url": "https://github.com/nushell/nushell",
-      "current_version": "0.117.0",
+      "current_version": "0.118.0",
       "filters": {
         "include_prereleases": false,
         "include_drafts": false,
